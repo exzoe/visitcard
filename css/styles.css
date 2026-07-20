@@ -74,22 +74,16 @@ a {
 }
 
 .logo {
-  display:flex;
+  display:inline-flex;
   align-items:center;
-  gap:11px;
-  font-size:13px;
-  font-weight:850;
-  letter-spacing:.06em
+  font-size:18px;
+  font-weight:900;
+  letter-spacing:.12em;
+  line-height:1
 }
 
 .logo-mark {
-  width:38px;
-  height:38px;
-  border-radius:12px;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(145deg,var(--blue),var(--violet));
-  box-shadow:0 10px 30px rgba(54,126,255,.32)
+  display:none
 }
 
 .nav {
@@ -318,11 +312,12 @@ h1 span {
 .avatar {
   width:36px;
   height:36px;
+  flex:none;
+  border:1px solid rgba(255,255,255,.13);
   border-radius:50%;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(145deg,var(--blue2),var(--violet));
-  font-weight:850
+  display:block;
+  background:linear-gradient(145deg,rgba(73,166,255,.2),rgba(124,109,255,.16));
+  box-shadow:inset 0 0 0 7px rgba(5,8,17,.62)
 }
 
 .bot-head div:last-child {
@@ -1210,5 +1205,899 @@ ul.clean li:before {
 
   .price-category-spaced {
     margin-top:48px
+  }
+}
+
+
+/* Универсальная подача двух направлений: сайты + Telegram-боты. */
+.dual-visual .phone {
+  width:250px;
+  min-height:485px;
+  padding:12px;
+  border-radius:38px;
+  transform:translate(98px,18px) rotate(4deg)
+}
+
+.dual-visual .phone:before {
+  inset:7px;
+  border-radius:31px
+}
+
+.dual-visual .phone-top {
+  height:28px
+}
+
+.dual-visual .notch {
+  width:60px;
+  height:18px
+}
+
+.dual-visual .bot-head {
+  height:54px
+}
+
+.dual-visual .chat {
+  min-height:374px;
+  padding:15px 10px
+}
+
+.dual-visual .bot-menu {
+  gap:6px
+}
+
+.dual-visual .bot-menu div {
+  padding:8px 10px
+}
+
+.browser-preview {
+  position:absolute;
+  left:-25px;
+  top:126px;
+  z-index:1;
+  width:430px;
+  min-height:310px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:24px;
+  background:#0c1220;
+  box-shadow:var(--shadow);
+  transform:rotate(-4deg)
+}
+
+.browser-bar {
+  height:38px;
+  padding:0 14px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  border-bottom:1px solid var(--line);
+  color:#7f8aa1;
+  font-size:9px
+}
+
+.browser-dots {
+  display:flex;
+  gap:5px
+}
+
+.browser-dots span,
+.site-browser-bar div span {
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:#41506a
+}
+
+.browser-body {
+  min-height:272px;
+  padding:37px 38px;
+  background:radial-gradient(circle at 85% 10%,rgba(124,109,255,.27),transparent 33%),radial-gradient(circle at 8% 100%,rgba(73,166,255,.17),transparent 34%),#11182a
+}
+
+.browser-label {
+  color:#88c5ff;
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:.13em
+}
+
+.browser-body h3 {
+  margin:10px 0 9px;
+  max-width:260px;
+  font-size:29px;
+  line-height:1.04;
+  letter-spacing:-.04em
+}
+
+.browser-body p {
+  max-width:285px;
+  margin:0;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.55
+}
+
+.browser-button {
+  width:max-content;
+  margin-top:19px;
+  padding:8px 13px;
+  border-radius:9px;
+  background:linear-gradient(135deg,var(--blue2),var(--violet));
+  font-size:9px;
+  font-weight:850
+}
+
+.browser-features {
+  margin-top:22px;
+  display:flex;
+  gap:7px
+}
+
+.browser-features span {
+  padding:5px 8px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  color:#aebbd1;
+  font-size:8px
+}
+
+.service {
+  position:relative
+}
+
+.service-type {
+  position:absolute;
+  right:20px;
+  top:20px;
+  padding:5px 8px;
+  border:1px solid rgba(73,166,255,.2);
+  border-radius:999px;
+  background:rgba(73,166,255,.07);
+  color:#9dcdff;
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:.04em
+}
+
+.service-type.web {
+  border-color:rgba(124,109,255,.24);
+  background:rgba(124,109,255,.08);
+  color:#c8c0ff
+}
+
+.service-icon.web {
+  background:rgba(124,109,255,.11)
+}
+
+.projects-group + .projects-group {
+  margin-top:62px
+}
+
+.project-group-head {
+  margin-bottom:20px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:30px
+}
+
+.project-group-head>div {
+  display:grid;
+  gap:4px
+}
+
+.project-group-label {
+  color:#8fcaff;
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:.12em;
+  text-transform:uppercase
+}
+
+.project-group-head h3 {
+  margin:0;
+  font-size:27px;
+  line-height:1.2
+}
+
+.project-group-head>span {
+  color:var(--muted);
+  font-size:13px
+}
+
+.project-wide {
+  display:grid;
+  grid-template-columns:1.16fr .84fr
+}
+
+.project-wide .project-visual {
+  min-height:410px
+}
+
+.project-wide .project-body {
+  padding:38px
+}
+
+.project-wide .project-body>p {
+  min-height:0
+}
+
+.webcase {
+  padding:34px;
+  background:radial-gradient(circle at 12% 15%,rgba(73,166,255,.22),transparent 32%),radial-gradient(circle at 88% 80%,rgba(124,109,255,.2),transparent 31%),linear-gradient(145deg,#151d31,#090e19)
+}
+
+.site-mockup {
+  width:min(100%,590px);
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:20px;
+  background:#080c15;
+  box-shadow:0 30px 75px rgba(0,0,0,.43);
+  transform:rotate(-2deg)
+}
+
+.site-browser-bar {
+  height:36px;
+  padding:0 13px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid var(--line);
+  color:#718097
+}
+
+.site-browser-bar div {
+  display:flex;
+  gap:5px
+}
+
+.site-page {
+  padding:19px;
+  background:radial-gradient(circle at 85% 10%,rgba(124,109,255,.2),transparent 28%),#0e1525
+}
+
+.site-nav {
+  display:flex;
+  align-items:center;
+  gap:17px;
+  color:#8693a9;
+  font-size:8px
+}
+
+.site-nav strong {
+  width:25px;
+  height:25px;
+  border-radius:8px;
+  display:grid;
+  place-items:center;
+  margin-right:auto;
+  background:linear-gradient(145deg,var(--blue),var(--violet));
+  color:white;
+  font-size:10px
+}
+
+.site-hero-mini {
+  min-height:212px;
+  display:grid;
+  grid-template-columns:1.25fr .75fr;
+  align-items:center;
+  gap:20px
+}
+
+.site-hero-mini small {
+  color:#8fcaff;
+  font-size:7px;
+  font-weight:850;
+  letter-spacing:.12em
+}
+
+.site-hero-mini h4 {
+  max-width:300px;
+  margin:8px 0 7px;
+  font-size:27px;
+  line-height:1.02;
+  letter-spacing:-.05em
+}
+
+.site-hero-mini p {
+  margin:0 0 14px;
+  color:#9aa8bd;
+  font-size:9px
+}
+
+.site-mini-button {
+  display:inline-block;
+  padding:7px 10px;
+  border-radius:8px;
+  background:linear-gradient(135deg,var(--blue2),var(--violet));
+  font-size:8px;
+  font-weight:850
+}
+
+.site-mini-art {
+  width:115px;
+  height:115px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:34px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(145deg,rgba(73,166,255,.36),rgba(124,109,255,.38));
+  box-shadow:0 20px 50px rgba(20,65,150,.25);
+  font-size:43px;
+  font-weight:900;
+  transform:rotate(8deg)
+}
+
+.site-mini-cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px
+}
+
+.site-mini-cards span {
+  height:38px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:rgba(255,255,255,.035)
+}
+
+.site-proof {
+  border-color:rgba(124,109,255,.28);
+  background:rgba(124,109,255,.09);
+  color:#d0caff
+}
+
+.site-proof:before {
+  color:#a99fff
+}
+
+@media(max-width:1030px) {
+  .browser-preview {
+    left:calc(50% - 285px)
+  }
+
+  .dual-visual .phone {
+    transform:translate(115px,18px) rotate(4deg)
+  }
+
+  .project-wide {
+    grid-template-columns:1fr
+  }
+
+  .project-wide .project-visual {
+    min-height:360px
+  }
+}
+
+@media(max-width:720px) {
+  .dual-visual {
+    min-height:525px;
+    transform:scale(.78);
+    margin:-42px -65px -55px
+  }
+
+  .browser-preview {
+    left:calc(50% - 290px);
+    top:140px
+  }
+
+  .dual-visual .phone {
+    transform:translate(118px,20px) rotate(4deg)
+  }
+
+  .project-group-head {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:8px
+  }
+
+  .projects-group + .projects-group {
+    margin-top:48px
+  }
+
+  .project-wide .project-visual {
+    min-height:300px;
+    padding:20px
+  }
+
+  .project-wide .project-body {
+    padding:27px
+  }
+
+  .site-hero-mini {
+    min-height:175px
+  }
+
+  .site-hero-mini h4 {
+    font-size:21px
+  }
+
+  .site-mini-art {
+    width:88px;
+    height:88px;
+    border-radius:27px;
+    font-size:34px
+  }
+}
+
+/* Веб-кейсы: визитка, интернет-магазин и сайт услуг. */
+.websites-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px
+}
+
+.website-project .project-visual {
+  min-height:330px
+}
+
+.website-project .project-body {
+  padding:29px
+}
+
+.website-project .project-body>p {
+  min-height:82px
+}
+
+.website-project .site-mockup {
+  width:min(100%,470px)
+}
+
+.website-project .site-hero-mini {
+  min-height:185px
+}
+
+.website-project .site-hero-mini h4 {
+  font-size:22px
+}
+
+.website-project .site-mini-art {
+  width:92px;
+  height:92px;
+  border-radius:28px;
+  font-size:35px
+}
+
+.belora-case {
+  padding:30px;
+  background:radial-gradient(circle at 15% 10%,rgba(218,196,177,.24),transparent 35%),radial-gradient(circle at 88% 84%,rgba(145,116,94,.22),transparent 34%),linear-gradient(145deg,#2b251f,#0d1017)
+}
+
+.belora-mockup {
+  width:min(100%,470px);
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:20px;
+  background:#f7f4ef;
+  box-shadow:0 30px 75px rgba(0,0,0,.44);
+  transform:rotate(2deg)
+}
+
+.belora-browser-bar {
+  height:36px;
+  padding:0 13px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid rgba(30,24,19,.12);
+  background:#f2eee8;
+  color:#74695f;
+  font-size:9px
+}
+
+.belora-browser-bar>div {
+  display:flex;
+  gap:5px
+}
+
+.belora-browser-bar span,
+.site-browser-bar span {
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:currentColor;
+  opacity:.55
+}
+
+.belora-preview {
+  height:264px;
+  overflow:hidden;
+  background:#f8f5f0
+}
+
+.belora-preview img {
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:top center
+}
+
+.live-proof {
+  border-color:rgba(218,196,177,.3);
+  background:rgba(218,196,177,.1);
+  color:#ead7c7
+}
+
+.live-proof:before {
+  color:#d9bda6
+}
+
+@media(max-width:1030px) {
+  .websites-grid {
+    grid-template-columns:1fr
+  }
+
+  .website-project .project-body>p {
+    min-height:0
+  }
+}
+
+@media(max-width:720px) {
+  .website-project .project-visual {
+    min-height:285px;
+    padding:20px
+  }
+
+  .website-project .project-body {
+    padding:27px
+  }
+
+  .belora-preview {
+    height:230px
+  }
+}
+
+
+/* Единая геометрия карточек кейсов и текстовый логотип без аватарки. */
+.project-grid,
+.websites-grid {
+  align-items:stretch;
+  grid-auto-rows:1fr
+}
+
+.project-grid .project-link,
+.websites-grid .project-link {
+  height:100%
+}
+
+.project-grid .project-visual,
+.website-project .project-visual {
+  flex:none
+}
+
+.project-grid .project-body {
+  display:grid;
+  grid-template-rows:28px minmax(64px,auto) minmax(104px,auto) 1fr auto;
+  flex:1
+}
+
+.project-grid .project-body>.tag,
+.project-grid .project-meta {
+  min-height:28px;
+  align-self:start
+}
+
+.project-grid .project-body h3,
+.website-project .project-body h3 {
+  align-self:start
+}
+
+.project-grid .project-body>p {
+  min-height:0
+}
+
+.project-grid .project-body ul.clean,
+.website-project .project-body ul.clean {
+  align-self:start
+}
+
+.project-grid .project-cta,
+.website-project .project-cta {
+  margin-top:0;
+  align-self:end
+}
+
+.website-project .project-body {
+  display:grid;
+  grid-template-rows:30px minmax(64px,auto) minmax(94px,auto) 1fr auto;
+  flex:1
+}
+
+.website-project .project-body>p {
+  min-height:0
+}
+
+.header .logo {
+  font-size:19px
+}
+
+.footer .logo {
+  font-size:17px
+}
+
+@media(max-width:1030px) {
+  .project-grid .project-body,
+  .website-project .project-body {
+    grid-template-rows:auto
+  }
+
+  .project-grid .project-body>p,
+  .website-project .project-body>p {
+    min-height:0
+  }
+}
+
+@media(max-width:720px) {
+  .header .logo {
+    font-size:17px
+  }
+}
+
+
+/* NOVADENT — третий веб-кейс. */
+.novadent-case {
+  padding:24px;
+  background:radial-gradient(circle at 16% 10%,rgba(35,190,204,.25),transparent 37%),radial-gradient(circle at 90% 84%,rgba(73,166,255,.18),transparent 35%),linear-gradient(145deg,#173c49,#0b1520)
+}
+
+.novadent-mockup {
+  width:min(100%,470px);
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;
+  background:#f7fbfd;
+  box-shadow:0 30px 75px rgba(0,0,0,.44);
+  transform:rotate(-1.5deg)
+}
+
+.novadent-browser-bar {
+  height:36px;
+  padding:0 13px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #dcebf0;
+  background:#eef7fa;
+  color:#68828c;
+  font-size:9px
+}
+
+.novadent-browser-bar>div {
+  display:flex;
+  gap:5px
+}
+
+.novadent-browser-bar span {
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:currentColor;
+  opacity:.55
+}
+
+.novadent-preview {
+  height:264px;
+  overflow:hidden;
+  padding:15px 17px 0;
+  color:#123747;
+  background:linear-gradient(145deg,#fbfeff,#eaf8fb)
+}
+
+.novadent-mini-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-size:7px;
+  color:#68828c
+}
+
+.novadent-mini-nav strong {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#123747;
+  font-size:10px;
+  letter-spacing:-.02em
+}
+
+.novadent-mini-nav i {
+  width:17px;
+  height:17px;
+  position:relative;
+  display:block;
+  border-radius:6px;
+  background:#12a9b8
+}
+
+.novadent-mini-nav i:before,
+.novadent-mini-nav i:after {
+  content:"";
+  position:absolute;
+  left:50%;
+  top:50%;
+  border-radius:99px;
+  background:#fff;
+  transform:translate(-50%,-50%)
+}
+
+.novadent-mini-nav i:before {
+  width:9px;
+  height:2px
+}
+
+.novadent-mini-nav i:after {
+  width:2px;
+  height:9px
+}
+
+.novadent-mini-hero {
+  min-height:182px;
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  align-items:center;
+  gap:8px
+}
+
+.novadent-mini-hero>div {
+  min-width:0
+}
+
+.novadent-mini-hero small {
+  color:#0b8492;
+  font-size:6px;
+  font-weight:900;
+  letter-spacing:.1em
+}
+
+.novadent-mini-hero h4 {
+  margin:7px 0 5px;
+  font-size:22px;
+  line-height:1;
+  letter-spacing:-.055em
+}
+
+.novadent-mini-hero p {
+  min-height:0;
+  margin:0 0 11px;
+  color:#66818d;
+  font-size:8px;
+  line-height:1.45
+}
+
+.novadent-mini-button {
+  display:inline-flex;
+  padding:7px 11px;
+  border-radius:999px;
+  color:#fff;
+  background:#12a9b8;
+  font-size:7px;
+  font-weight:900
+}
+
+.novadent-mini-hero img {
+  width:100%;
+  height:166px;
+  object-fit:contain;
+  object-position:center bottom
+}
+
+.novadent-mini-stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:7px
+}
+
+.novadent-mini-stats span {
+  height:27px;
+  border:1px solid #dcebf0;
+  border-radius:8px;
+  background:#fff
+}
+
+.novadent-proof {
+  border-color:rgba(18,169,184,.32);
+  background:rgba(18,169,184,.1);
+  color:#96eef4
+}
+
+.novadent-proof:before {
+  color:#29c8d6
+}
+
+/* На широком экране три карточки, затем две и одна. */
+@media(max-width:1180px) {
+  .websites-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+}
+
+@media(max-width:760px) {
+  .websites-grid {
+    grid-template-columns:1fr
+  }
+
+  .novadent-preview {
+    height:230px
+  }
+
+  .novadent-mini-hero {
+    min-height:155px
+  }
+
+  .novadent-mini-hero img {
+    height:142px
+  }
+}
+
+
+/* Финальная фиксация геометрии портфолио и прайса. */
+.websites-grid {
+  align-items:stretch;
+  grid-auto-rows:1fr;
+}
+
+.website-project {
+  height:100%;
+}
+
+/* Визуальные превью имеют разную внутреннюю высоту, поэтому
+   фиксируем одинаковую внешнюю область на широких экранах. */
+.website-project .project-visual {
+  height:400px;
+  min-height:400px;
+  overflow:hidden;
+}
+
+.website-project .project-body {
+  grid-template-rows:30px minmax(68px,auto) minmax(100px,auto) 1fr auto;
+}
+
+.prices {
+  align-items:stretch;
+  grid-auto-rows:1fr;
+}
+
+.prices .price {
+  height:100%;
+}
+
+@media (max-width:1180px) and (min-width:761px) {
+  .websites-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  /* Не сбрасываем строки карточек в auto в двухколоночном режиме. */
+  .website-project .project-body {
+    grid-template-rows:30px minmax(68px,auto) minmax(100px,auto) 1fr auto;
+  }
+}
+
+@media (max-width:760px) {
+  .websites-grid {
+    grid-template-columns:1fr;
+  }
+
+  .website-project .project-visual {
+    height:auto;
+    min-height:285px;
+  }
+
+  .website-project .project-body {
+    grid-template-rows:auto;
+  }
+}
+
+
+@media (max-width:1030px) and (min-width:721px) {
+  /* В двухколоночном прайсе акцентная карточка больше не ломает порядок. */
+  .prices .price.accent {
+    grid-column:auto;
+  }
+
+  .prices .price:last-child {
+    grid-column:span 2;
   }
 }
