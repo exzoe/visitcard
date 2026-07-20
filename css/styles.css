@@ -1097,3 +1097,118 @@ ul.clean li:before {
   }
 
 }
+
+/* Кликабельные карточки портфолио. */
+.project-link {
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  cursor:pointer
+}
+
+.project-link .project-body {
+  flex:1;
+  display:flex;
+  flex-direction:column
+}
+
+.project-link:focus-visible {
+  outline:3px solid rgba(73,166,255,.7);
+  outline-offset:4px
+}
+
+.project-link:hover .project-cta,
+.project-link:focus-visible .project-cta {
+  color:#d9edff;
+  transform:translateX(3px)
+}
+
+.project-meta {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px
+}
+
+.project-proof {
+  padding:5px 9px;
+  border:1px solid rgba(56,214,155,.22);
+  border-radius:999px;
+  background:rgba(56,214,155,.08);
+  color:#8ce8c5;
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:.03em;
+  white-space:nowrap
+}
+
+.project-proof:before {
+  content:"●";
+  margin-right:5px;
+  font-size:8px
+}
+
+.project-cta {
+  margin-top:auto;
+  padding-top:22px;
+  color:#8fcaff;
+  font-size:13px;
+  font-weight:850;
+  transition:.2s
+}
+
+/* Заголовки отдельных направлений в прайсе. */
+.price-category {
+  margin:0 0 18px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:24px
+}
+
+.price-category-spaced {
+  margin-top:58px
+}
+
+.price-category-label {
+  color:#8fcaff;
+  font-size:11px;
+  font-weight:850;
+  letter-spacing:.12em;
+  text-transform:uppercase
+}
+
+.price-category h3 {
+  margin:5px 0 0;
+  font-size:24px;
+  line-height:1.2
+}
+
+.complexity-badge {
+  flex:none;
+  padding:7px 12px;
+  border:1px solid rgba(124,109,255,.25);
+  border-radius:999px;
+  background:rgba(124,109,255,.08);
+  color:#c8c0ff;
+  font-size:11px;
+  font-weight:800
+}
+
+@media(max-width:720px) {
+  .project-meta {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:8px
+  }
+
+  .price-category {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:12px
+  }
+
+  .price-category-spaced {
+    margin-top:48px
+  }
+}
